@@ -1,0 +1,7 @@
+{
+  "watch": ["src"],
+  "ext": "ts",
+  "ignore": ["node_modules", "dist", "uploads", "**/*.spec.ts", "**/*.test.ts"],
+  "delay": 500,
+  "exec": "tsx src/server.ts"
+}
